@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="AssetPulse.Api/AssetPulse.Api.csproj" Id="6f20be34-b640-4a7c-ba6a-23fabc636266" />
+  <Project Path="AssetPulse.Application/AssetPulse.Application.csproj" Id="c5d7d3e2-033a-478b-a926-de82a0854bd6">
+    <BuildDependency Project="AssetPulse.Domain/AssetPulse.Domain.csproj" />
+  </Project>
+  <Project Path="AssetPulse.Domain/AssetPulse.Domain.csproj" Id="03294190-5148-4c2e-bed4-fd47844fb3d0" />
+  <Project Path="AssetPulse.Infrastructure/AssetPulse.Infrastructure.csproj" Id="dbd38bab-08ca-46c0-9958-2f29e19633b4">
+    <BuildDependency Project="AssetPulse.Domain/AssetPulse.Domain.csproj" />
+  </Project>
+  <Project Path="AssetPulse.UnitTests/AssetPulse.UnitTests.csproj" Id="a8c9345a-6310-4bdd-a32e-c37e2f31497c" />
+</Solution>
