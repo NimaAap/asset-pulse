@@ -13,3 +13,7 @@ Under active development.
 - Distributed systems
 - Automated testing and CI/CD
 - Production-oriented engineering practices
+
+## Project Management
+
+Development tasks and project planning are managed in Azure Boards.
