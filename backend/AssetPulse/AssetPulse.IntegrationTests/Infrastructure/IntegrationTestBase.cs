@@ -10,6 +10,7 @@ public abstract class IntegrationTestBase
 {
     private PostgreSqlContainer? _container;
     private CustomWebApplicationFactory? _factory;
+    protected IServiceProvider Services => _factory!.Services;
 
     protected HttpClient Client { get; private set; } = null!;
 
