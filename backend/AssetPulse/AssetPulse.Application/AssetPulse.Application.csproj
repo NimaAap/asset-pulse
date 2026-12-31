@@ -15,4 +15,9 @@
     <ProjectReference Include="..\AssetPulse.Domain\AssetPulse.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Organizations\Commands\UpdateOrganization\" />
+    <Folder Include="Organizations\Queries\" />
+  </ItemGroup>
+
 </Project>
