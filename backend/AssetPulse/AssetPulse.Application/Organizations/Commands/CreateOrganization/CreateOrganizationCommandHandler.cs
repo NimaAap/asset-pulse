@@ -10,9 +10,7 @@ public sealed class CreateOrganizationCommandHandler(
     IUnitOfWork unitOfWork)
     : ICommandHandler<CreateOrganizationCommand, Guid>
 {
-    public async Task<Guid> HandleAsync(
-        CreateOrganizationCommand command,
-        CancellationToken cancellationToken)
+    public async Task<Guid> HandleAsync(CreateOrganizationCommand command, CancellationToken cancellationToken)
     {
         var organization = Organization.Create(command.Name);
 
