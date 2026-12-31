@@ -1,6 +1,23 @@
-@AssetPulse.Api_HostAddress = http://localhost:5184
+@baseUrl = https://localhost:7256
 
-GET {{AssetPulse.Api_HostAddress}}/health/
-Accept: application/json
+### Create Organization
+POST {{baseUrl}}/api/organizations
+Content-Type: application/json
 
-###
+{
+  "name": "AssetPulse Demo"
+}
+
+### Get Organizations
+GET {{baseUrl}}/api/organizations?skip=0&take=100
+
+### Get Organization By ID
+GET {{baseUrl}}/api/organizations/YOUR_ORGANIZATION_ID
+
+### Update Organization
+PUT {{baseUrl}}/api/organizations/YOUR_ORGANIZATION_ID
+Content-Type: application/json
+
+{
+  "name": "AssetPulse Demo Updated"
+}
