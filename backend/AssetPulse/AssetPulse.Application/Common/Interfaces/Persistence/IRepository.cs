@@ -5,9 +5,11 @@ namespace AssetPulse.Application.Common.Interfaces.Persistence
 {
     public interface IRepository<T> where T : AggregateRoot
     {
+        Task<T?> GetByIdAsync(Guid id, CancellationToken cancellationToken = default);
+
         Task<T?> GetByIdAsync(
-            Guid id, 
-            IReadOnlyCollection<Expression<Func<T, object?>>>? includes, 
+            Guid id,
+            IReadOnlyCollection<Expression<Func<T, object?>>>? includes,
             CancellationToken cancellationToken = default);
 
         Task<IReadOnlyList<T>> GetAsync(

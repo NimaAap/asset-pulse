@@ -7,5 +7,6 @@
   <Project Path="AssetPulse.Infrastructure/AssetPulse.Infrastructure.csproj" Id="dbd38bab-08ca-46c0-9958-2f29e19633b4">
     <BuildDependency Project="AssetPulse.Domain/AssetPulse.Domain.csproj" />
   </Project>
+  <Project Path="AssetPulse.IntegrationTests/AssetPulse.IntegrationTests.csproj" Id="b5c715d6-2186-4fb0-8f7d-f31a952513eb" />
   <Project Path="AssetPulse.UnitTests/AssetPulse.UnitTests.csproj" Id="a8c9345a-6310-4bdd-a32e-c37e2f31497c" />
 </Solution>

@@ -1,4 +1,5 @@
-﻿using FluentValidation;
+﻿using AssetPulse.Application.Common.Exceptions;
+using FluentValidation;
 using Microsoft.AspNetCore.Diagnostics;
 
 namespace AssetPulse.Api.ExceptionHandling
@@ -36,6 +37,18 @@ namespace AssetPulse.Api.ExceptionHandling
                 await Results.ValidationProblem(
                     errors,
                     title: "Validation failed.",
+                    extensions: extensions)
+                    .ExecuteAsync(httpContext);
+
+                return true;
+            }
+
+            if (exception is NotFoundException notFoundException)
+            {
+                await Results.Problem(
+                    statusCode: StatusCodes.Status404NotFound,
+                    title: "Resource not found.",
+                    detail: notFoundException.Message,
                     extensions: extensions)
                     .ExecuteAsync(httpContext);
 

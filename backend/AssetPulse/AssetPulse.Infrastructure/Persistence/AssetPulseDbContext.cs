@@ -1,4 +1,5 @@
 ﻿using AssetPulse.Domain.Common;
+using AssetPulse.Domain.Organizations;
 using Microsoft.EntityFrameworkCore;
 
 namespace AssetPulse.Infrastructure.Persistence
@@ -9,6 +10,8 @@ namespace AssetPulse.Infrastructure.Persistence
         {
 
         }
+
+        public DbSet<Organization> Organizations => Set<Organization>();
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
