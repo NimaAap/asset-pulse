@@ -16,7 +16,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Organizations\Commands\UpdateOrganization\" />
     <Folder Include="Organizations\Queries\" />
   </ItemGroup>
 

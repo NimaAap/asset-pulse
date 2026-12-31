@@ -1,10 +1,3 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace AssetPulse.Application.Organizations.Dtos;
 
-namespace AssetPulse.Application.Organizations.Dtos
-{
-    internal class OrganizationDto
-    {
-    }
-}
+public sealed record OrganizationDto(Guid Id, string Name);
